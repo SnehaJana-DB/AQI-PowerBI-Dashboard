@@ -29,5 +29,7 @@ This project is an interactive Power BI dashboard that analyzes Air Quality Inde
 
 ## 👩‍💻 Author
 **Sneha Jana**
+
 **B.Sc. Data Science** 
+
 **2nd Year**
